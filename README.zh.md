@@ -28,7 +28,7 @@ dsh plugin --profile desktop add /path/to/dsh-rhodes-island
 dsh plugin --profile desktop add ./dsh-rhodes-island-1.0.0.tgz
 
 # 从 GitHub
-dsh plugin --profile desktop add github:chiyuhan59-debug/dsh-rhodes-island
+dsh plugin --profile desktop add github:Babel-Astral/dsh-rhodes-island
 ```
 
 装完**重启 DSH**（Host 半要在启动时注册路由与首屏注入）。

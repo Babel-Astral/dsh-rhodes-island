@@ -30,7 +30,7 @@ dsh plugin --profile desktop add /path/to/dsh-rhodes-island
 dsh plugin --profile desktop add ./dsh-rhodes-island-1.0.0.tgz
 
 # from GitHub
-dsh plugin --profile desktop add github:chiyuhan59-debug/dsh-rhodes-island
+dsh plugin --profile desktop add github:Babel-Astral/dsh-rhodes-island
 ```
 
 Restart DSH after installing (the Host half registers routes and the first-paint injection at startup).
