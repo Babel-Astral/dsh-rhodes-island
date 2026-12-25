@@ -1,0 +1,55 @@
+{
+  "name": "dsh-rhodes-island",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness 罗德岛主题插件:把一张自定义图片设为整体背景,并按《明日方舟》罗德岛风格重塑界面配色、边框、斜切角与 HUD 装饰层,附设置页可调背景模糊/暗化/面板透明度。Rhodes Island themed UI skin for DeepSeek Harness: a custom image as the app background plus a dark tech-blue token palette, angled-corner panels and an HUD decoration layer, with a settings page for blur, scrim and panel opacity.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE",
+    "assets"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "theme",
+    "skin",
+    "background",
+    "wallpaper",
+    "rhodes-island",
+    "arknights",
+    "web-ui"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chiyuhan59-debug/dsh-rhodes-island.git"
+  },
+  "homepage": "https://github.com/chiyuhan59-debug/dsh-rhodes-island#readme",
+  "bugs": "https://github.com/chiyuhan59-debug/dsh-rhodes-island/issues"
+}

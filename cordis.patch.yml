@@ -1,0 +1,20 @@
+# dsh-rhodes-island — bundle patch
+#
+# 插件的「挂载声明」。DSH 启动时按 bundle 层栈叠加各插件的 patch，
+# 本文件把罗德岛主题插件插入当前 profile 的配置树。
+#
+# 安装：
+#   dsh plugin --profile desktop add dsh-rhodes-island
+#
+# 想改默认值就在这里加 config 行（只写要改的字段）：
+#   - insert:
+#       - id: dsh-rhodes-island
+#         name: dsh-rhodes-island
+#         config:
+#           scrim: 0.6
+#           blur: 8
+#           panelAlpha: 0.9
+
+- insert:
+    - id: dsh-rhodes-island
+      name: dsh-rhodes-island

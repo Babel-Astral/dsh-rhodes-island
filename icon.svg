@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Rhodes Island theme">
+  <rect width="64" height="64" rx="4" fill="#060a0f"/>
+  <path d="M32 6 L58 32 L32 58 L6 32 Z" fill="none" stroke="#2fc6f0" stroke-width="2.6"/>
+  <path d="M32 16 L48 32 L32 48 L16 32 Z" fill="rgba(47,198,240,.14)" stroke="rgba(47,198,240,.55)" stroke-width="1.6"/>
+  <path d="M32 13 V51" stroke="#e8f2f8" stroke-width="2.6" stroke-linecap="square"/>
+  <path d="M21 32 H43" stroke="#e8f2f8" stroke-width="2.6" stroke-linecap="square"/>
+  <path d="M6 32 H11" stroke="rgba(112,198,232,.6)" stroke-width="1.6"/>
+  <path d="M53 32 H58" stroke="rgba(112,198,232,.6)" stroke-width="1.6"/>
+</svg>

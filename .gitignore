@@ -1,0 +1,7 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# 内置背景图由使用者提供，版权归原作者；仓库不含该图
+assets/background.png
